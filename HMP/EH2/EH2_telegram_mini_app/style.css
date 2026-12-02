@@ -1,4 +1,5 @@
 body {
+  content: 95% screen;
   font-family: sans-serif;
   background: #0f0f1a;
   color: white;
@@ -198,8 +199,8 @@ button:hover {
 }
 
 .orb-container {
-  height: 345px;
-  width: 345px;
+  height: 360px;
+  width: 360px;
   background: url('assets/cosmic.jpeg');
   background-size: cover;
   border-radius: 75%;

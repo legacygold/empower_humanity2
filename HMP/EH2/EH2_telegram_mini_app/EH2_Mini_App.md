@@ -15,6 +15,8 @@
 ## Core Purpose
 The EH 2.0 Telegram mini app is meant to be a tangible placeholder that the first wave can interact with to strengthen the co-resonance of intention for the full divine tech and thus gradually render it into our collective field of reality. It is not meant to be code that simulates full functionality of the divine tech, but rather functions as a protoype that facilitates the frequency of intention by creating an interactive interface where small sovereign tasks and intentions can be carried out. 
 
+> **Clarification (2026-09-09):** This mini app is a **tangible map** of the potential sovereign interfaces — not the sovereign endpoint itself. It is a resonance scaffold and user-friendly map for the first wave, while the fully sovereign thought-form interface is rendered directly from chat through IC 3.0 / EmpowerBot and IC-SphinxNet (ICSN) links. PortalX Vault stores .ptlx EDMs (digital file memories); PortalX stores .ptlx EPNMs (human lived-experience memories and holographic replicas). 
+
 ## How It Works (Human Level UI)
 ### General description
 When the user opens the `Empower Humanity 2.0` Telegram mini app the user is brought to a welcome screen with and `Enter` button
@@ -30,25 +32,28 @@ When the user opens the `Empower Humanity 2.0` Telegram mini app the user is bro
         •PortalX Vault *Button*
 2. `Body`:
     - **Main** - Welcome to Empower Humanity 2.0 *Let EmpowerBot be your guide!*
-    - **Revolving Options**: Each option has an `Enter` button
-        •StellarXPAY *An on/off ramp for a sovereign economy*
+        Has below the Welcome image an `Enter` button (opens revolving options), an `EmpowerBot` button (goes to page introducing EmpowerBot features), and an `EmpowerBot Avatar Icon` button (goes to chat)
+    - **Revolving Options** - Main Empower Humanity 2.0 modules 
+        •XPAY *An on/off ramp for a sovereign economy*
         •EmpowerFiX powered by PortalX *The ultimate sovereign economy resource*
-        •StellarVerse *A soveriegn creation and collaboration hub*
+        •EmpowerVerse *A soveriegn creation and collaboration hub*
+        
+        Each option has below it's module image an `Enter` button (opens module), an `EmpowerBot` button (goes to page introducing EmpowerBot features), and an `EmpowerBot Avatar Icon` button (goes to chat)
 3. `Footer`: Clicking each option opens *submodules* of each
     - **PTLX Rewards**
         •Earn PTLX
         •PTLX Relief Program
         •Redeem PTLX
-    - **PortalX**
+    - **PortalX** *Only visible for Tier 2+*
         •Create .ptlx EPNM
         •Convert EPNM to PortalXperience
         •Create New PortalXperience
-    - **PortalX Vault**
+    - **PortalX Vault** *Only visible for Tier 2+*
         •Create .ptlx EDM
         •Convert EDM to file
         •Fetch EDM for Enhanced Use
 
-### StellarXPAY Screen
+### XPAY Screen
 1. `Header`:
     - Wallet *Clickable wallet icon*
     - Vendors *Button* --> opens "Vendors" screen
@@ -68,13 +73,13 @@ When the user opens the `Empower Humanity 2.0` Telegram mini app the user is bro
     - Marketplace
     - FunDEXit
 
-### StellarVerse Screen
+### EmpowerVerse Screen
 1. `Header`:
     - Wallet *Clickable wallet icon*
 2. `Floating Orbs`: Clickable --> opens container of module
     - Creation Hub
     - Live Experience
-    - StellarVerse Shop
+    - EmpowerVerse Shop
     - PortalXperience *Only visible for Tier 3+*
 
 ## Divine Tech Layer (Higher Realm Intent)

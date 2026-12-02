@@ -194,7 +194,7 @@ function goHome() {
 // ---------------------------------------------------
 async function loadWalletContent() {
   try {
-  const resp = await fetch('src/wallet/wallet.html');
+  const resp = await fetch('src/wallet/empowerfix_wallets.html');
   const html = await resp.text();
 
   // Extract and inject CSS link

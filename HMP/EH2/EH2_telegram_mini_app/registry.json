@@ -48,9 +48,10 @@
       "minTier": 1,
       "submodules": {
         "tutorials": { "name": "Tutorials", "path": "../EmpowerFiX/Tutorials", "minTier": 1 },
-        "portalx-lite": { "name": "PortalX LITE", "path": "../EmpowerFiX/PortalX-LITE", "minTier": 1 },
+        "sovereign-services": { "name": "Sovereign Services", "path": "../EmpowerFiX/Sovereign-Services", "minTier": 1 },
         "marketplace": { "name": "Marketplace", "path": "../EmpowerFiX/Marketplace", "minTier": 1 },
         "vendors": { "name": "Vendors", "path": "../EmpowerFiX/Vendors", "minTier": 1 },
+        "portalx-lite": { "name": "PortalX Pools", "path": "../EmpowerFiX/PortalX_Pools", "minTier": 1 },
         "fundexit": { "name": "FunDEXit", "path": "../EmpowerFiX/FunDEXit", "minTier": 1 }
       }
     },
